@@ -1,4 +1,4 @@
-# Supervised Learning models - II — 2026-07-05
+# Supervised Learning models - II
 
 ## SVM (Support Vector Machine)
 **TL;DR:** Finds the widest possible gap between classes.
