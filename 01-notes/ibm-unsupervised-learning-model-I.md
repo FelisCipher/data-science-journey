@@ -1,4 +1,4 @@
-# Unsupervised Learning  Model - Part I — [2026-07-06]
+# Unsupervised Learning  Model - Part I
 
 ## TL;DR
 
