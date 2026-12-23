@@ -1,4 +1,4 @@
-# Unsupervised Learning models Part II — 2026-07-07
+# Unsupervised Learning models Part II
 
 ## TL;DR
 - **PCA (Principal Component Analysis)** is a **linear** dimensionality reduction technique that projects data onto directions of maximum variance.
