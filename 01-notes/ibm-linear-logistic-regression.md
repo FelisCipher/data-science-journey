@@ -1,4 +1,4 @@
-# Linear and Logistic Regression — 2026-07-03
+# Linear and Logistic Regression
 
 ## TL;DR
 | Model                          | Purpose                   | Input Features                                     | Output                          | Key Idea                                                                                                                                         | When to Use                                            |
