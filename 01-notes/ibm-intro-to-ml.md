@@ -1,4 +1,4 @@
-# Introduction to Machine Learning — 2026-07-02
+# Introduction to Machine Learning
 
 ## TL;DR
 Machine Learning is a set of techniques that let a program find patterns in data and make predictions or decisions, without being explicitly programmed with hardcoded rules for every case.
