@@ -1,4 +1,4 @@
-# Evaluatin Machine Learning model - 2026-07-08
+# Evaluatin Machine Learning model
 
 ## TL;DR
 
