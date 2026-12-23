@@ -1,4 +1,4 @@
-# Supervised Learning models - I — 2026-07-04
+# Supervised Learning models - I
 
 ## Classification
 **TL;DR:** Predict a category.
